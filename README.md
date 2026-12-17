@@ -1,1 +1,1 @@
-# geektrust-ds-problem-15-csharp-starter-kit
+# csharp-interview-string-input-starter-kit
